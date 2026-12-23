@@ -72704,5 +72704,51 @@ QuestInfoList = {
 		NpcNavi = "xmas",
 		NpcPosX = 135,
 		NpcPosY = 208
+	},
+	[291316] = {
+		Title = "World Bounty-Poring Island",
+		IconName = "ico_dq.bmp",
+		Description = {
+			"Take the mission from <NAVI>[World Bounty]<INFO>poring_tw,249,191,0,101,0</INFO></NAVI> and help Magical Boy. Defeat any 100 Monsters in the field."
+		},
+		Summary = ""
+	},
+	[291317] = {
+		Title = "[Stand by]World Bounty-Poring Island",
+		IconName = "ico_dq.bmp",
+		Description = {
+			"The mission has been completed. You can take another mission tomorrow from <NAVI>[World Bounty]<INFO>poring_tw,249,191,0,101,0</INFO></NAVI>."
+		},
+		Summary = "Reset at 4am",
+		CoolTimeQuest = 1
+	},
+	[291318] = {
+		Title = "World Bounty-Poring Island",
+		IconName = "ico_dq.bmp",
+		Description = {
+			"Take the mission from <NAVI>[World Bounty]<INFO>poring_tw,249,191,0,101,0</INFO></NAVI> and help Magical Boy. Defeat any 100 Monsters in the field."
+		},
+		Summary = ""
+	},
+	[293140] = {
+		Title = "Poring Island Entry",
+		Description = {
+			"You can enter Poring Island once per day, but you can enter one more time if you have a Poring Island Entry Ticket!"
+		},
+		Summary = "Use a Poring Island Entry Ticket to enter one more time"
+	},
+	[293141] = {
+		Title = "Poring Island - 2nd Entry",
+		Description = {
+			"You can enter Poring Island once per day, but you can enter one more time if you have a Fool's Reset Ticket!"
+		},
+		Summary = "Use a Reset Ticket to enter one more time"
+	},
+	[293142] = {
+		Title = "Poring Island - 3rd Entry",
+		Description = {
+			"You can enter Poring Island up to three times per day. You cannot enter again, even with a Reset Ticket. Please come back tomorrow!"
+		},
+		Summary = "You can enter again tomorrow"
 	}
 }
