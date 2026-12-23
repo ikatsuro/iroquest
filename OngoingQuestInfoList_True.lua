@@ -72501,5 +72501,208 @@ QuestInfoList = {
 		Title = "Lucius, a mysterious student", 
 		Description = {}, 
 		Summary = "" 
+	},
+	[297203] = {
+		Title = "[Daily] Holiday Cleanup (30)",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Serang asked you to help clear out 100 monsters at level 30 or higher.",
+			"Take your time, keep things peaceful, and report back once you're done!"
+		},
+		Summary = "Defeat Lv.30 or higher monster",
+		NpcSpr = "4_4JOB_SERANG",
+		NpcNavi = "xmas",
+		NpcPosX = 135,
+		NpcPosY = 208
+	},
+	[297204] = {
+		Title = "[Daily] Holiday Cleanup (90)",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Serang asked you to help clear out 100 monsters at level 90 or higher.",
+			"Take your time, keep things peaceful, and report back once you're done!"
+		},
+		Summary = "Defeat Lv.90 or higher monster",
+		NpcSpr = "4_4JOB_SERANG",
+		NpcNavi = "xmas",
+		NpcPosX = 135,
+		NpcPosY = 208
+	},
+	[297205] = {
+		Title = "[Daily] Holiday Cleanup (150)",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Serang asked you to help clear out 100 monsters at level 150 or higher.",
+			"Take your time, keep things peaceful, and report back once you're done!"
+		},
+		Summary = "Defeat Lv.150 or higher monster",
+		NpcSpr = "4_4JOB_SERANG",
+		NpcNavi = "xmas",
+		NpcPosX = 135,
+		NpcPosY = 208
+	},
+	[297206] = {
+		Title = "[Daily] Holiday Cleanup (200)",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Serang asked you to help clear out 100 monsters at level 200 or higher.",
+			"Take your time, keep things peaceful, and report back once you're done!"
+		},
+		Summary = "Defeat Lv.200 or higher monster",
+		NpcSpr = "4_4JOB_SERANG",
+		NpcNavi = "xmas",
+		NpcPosX = 135,
+		NpcPosY = 208
+	},
+	[297207] = {
+		Title = "[Cooldown] Holiday Cleanup",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"You've cleared out plenty of monsters for today.",
+			"Go grab a warm drink, take it easy, and check back with Serang tomorrow."
+		},
+		Summary = "Reset at 4 AM",
+		CoolTimeQuest = 1,
+		NpcSpr = "4_4JOB_SERANG",
+		NpcNavi = "xmas",
+		NpcPosX = 135,
+		NpcPosY = 208
+	},
+	[297208] = {
+		Title = "[Event] Sweet Holiday Treats",
+		IconName = "ico_ev.bmp",
+		Description = { "You received the gathering quest from Maggi." },
+		Summary = "Listen to Maggi's request",
+		NpcSpr = "4_4JOB_MAGGI",
+		NpcNavi = "xmas",
+		NpcPosX = 140,
+		NpcPosY = 208
+	},
+	[297209] = {
+		Title = "[Daily] Sweet Holiday Treats",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Maggi is collecting 50 Candy Canes to hand out as Christmas treats for the children.",
+			"Gather some up and bring them to her in Lutie to help spread the holiday cheer!"
+		},
+		Summary = "Collect 50 Candy Cane",
+		NpcSpr = "4_4JOB_MAGGI",
+		NpcNavi = "xmas",
+		NpcPosX = 140,
+		NpcPosY = 208
+	},
+	[297210] = {
+		Title = "[Cooldown] Sweet Holiday Treats",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"You've already shared plenty of Candy Canes with Maggi today.",
+			"Check back with her tomorrow if you have more treats to spare!"
+		},
+		Summary = "Reset at 4 AM",
+		CoolTimeQuest = 1,
+		NpcSpr = "4_4JOB_MAGGI",
+		NpcNavi = "xmas",
+		NpcPosX = 140,
+		NpcPosY = 208
+	},
+	[297211] = {
+		Title = "[Event] Santa Rescue",
+		IconName = "ico_ev.bmp",
+		Description = { "You received the a rescue request from Friederike." },
+		Summary = "Listen to Friederike's request",
+		NpcSpr = "4_EP19_FRIEDERIKE",
+		NpcNavi = "xmas",
+		NpcPosX = 155,
+		NpcPosY = 208
+	},
+	[297212] = {
+		Title = "[Daily] MD - Santa Rescue",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Some self-proclaimed Monarch Penguin is throwing an eternal-winter tantrum inside the icy rift with Santa as his hostage.",
+			"Shatter his Frozen Pillars, knock some sense into the overgrown bird, and check in with Santa before Friederike loses her holiday spirit!"
+		},
+		Summary = "Rescue Santa Claus",
+		NpcSpr = "4_EP19_FRIEDERIKE",
+		NpcNavi = "xmas",
+		NpcPosX = 155,
+		NpcPosY = 208
+	},
+	[297213] = {
+		Title = "[Daily] MD - Spoils of the Rescue",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Santa Claus is safe and Monarch Penguin's chilly drama has been shut down for the day.",
+			"Grab your goodies from the Christmas Box beside Santa before making your grand exit back to Lutie."
+		},
+		Summary = "Claim your Christmas presents",
+		NpcSpr = "4_NONMYSTCASE",
+		NpcNavi = "xmas",
+		NpcPosX = 155,
+		NpcPosY = 208
+	},
+	[297214] = {
+		Title = "[Cooldown] MD - Santa Rescue",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"Encore applause is flattering, darling, but you've already played winter savior for today.",
+			"Rest up and come see Friederike tomorrow if that penguin dares to ruin her holiday again."
+		},
+		Summary = "Reset at 4 AM",
+		CoolTimeQuest = 1,
+		NpcSpr = "4_EP19_FRIEDERIKE",
+		NpcNavi = "xmas",
+		NpcPosX = 155,
+		NpcPosY = 208
+	},
+	[297215] = {
+		Title = "[Cooldown] Warmth of the Christmas Bonfire",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"You rested by the Warming Bonfire in Lutie and felt its gentle flame drive away the winter chill.",
+			"Come back tomorrow once the cooldown fades if you need its warmth and blessing again (up to 3 rests per day)."
+		},
+		Summary = "Reset at 4 AM",
+		CoolTimeQuest = 1,
+		NpcSpr = "4_BONFIRE",
+		NpcNavi = "xmas",
+		NpcPosX = 160,
+		NpcPosY = 208
+	},
+	[297216] = {
+		Title = "[Event] Xmas 2026 Pope Story Done",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"You met a familiar girl dressed in travel clothes who had slipped away quietly to see Santa Claus.",
+			"After hearing that you rescued Santa and saved Christmas once again, she thanked you warmly and named you an Ally of Justice."
+		},
+		Summary = "Title Ally of Justice obtained",
+		NpcSpr = "VR_MD_POPE",
+		NpcNavi = "xmas",
+		NpcPosX = 158,
+		NpcPosY = 209
+	},
+	[297217] = {
+		Title = "[Event] Xmas 2026 MD Title Claim",
+		IconName = "ico_ev.bmp",
+		Description = {
+			"You bullied Monarch Penguin and rescued Santa Claus ten whole times, keeping Friederike thoroughly entertained.",
+			"In return, she awarded you the Winter Soldier title!"
+		},
+		Summary = "Title Winter Soldier obtained",
+		NpcSpr = "4_EP19_FRIEDERIKE",
+		NpcNavi = "xmas",
+		NpcPosX = 155,
+		NpcPosY = 208
+	},
+	[297218] = {
+		Title = "[Event] Holiday Cleanup",
+		IconName = "ico_ev.bmp",
+		Description = { "You received the hunting quest from Serang." },
+		Summary = "Listen to Serang's request",
+		NpcSpr = "4_4JOB_SERANG",
+		NpcNavi = "xmas",
+		NpcPosX = 135,
+		NpcPosY = 208
 	}
 }
